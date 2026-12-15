@@ -30,6 +30,12 @@ const RECOMMENDED = new Set([
 ]);
 
 export default function PickPage() {
+  // Curation is a local tool. The site is a static export, so returning an empty
+  // shell in a production build keeps the catalogue private without failing the build.
+  if (process.env.NODE_ENV === "production") {
+    return <main id="main" />;
+  }
+
   const items: PickItem[] = projects
     .filter((project) => !project.hidden)
     .map((project) => ({
