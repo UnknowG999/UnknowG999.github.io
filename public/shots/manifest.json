@@ -1,0 +1,343 @@
+{
+  "generatedAt": "2026-12-13T05:15:50.277Z",
+  "items": [
+    {
+      "slug": "bkk-cctv-dsde",
+      "ok": true,
+      "url": "http://localhost:3100",
+      "desktop": "/shots/bkk-cctv-dsde/desktop.png",
+      "mobile": "/shots/bkk-cctv-dsde/mobile.png"
+    },
+    {
+      "slug": "PokerG",
+      "ok": true,
+      "url": "http://127.0.0.1:3120",
+      "desktop": "/shots/PokerG/desktop.png",
+      "mobile": "/shots/PokerG/mobile.png"
+    },
+    {
+      "slug": "Kortex",
+      "ok": true,
+      "url": "http://127.0.0.1:3101",
+      "desktop": "/shots/Kortex/desktop.png",
+      "mobile": "/shots/Kortex/mobile.png"
+    },
+    {
+      "slug": "Meridian",
+      "ok": true,
+      "url": "http://127.0.0.1:3102",
+      "desktop": "/shots/Meridian/desktop.png",
+      "mobile": "/shots/Meridian/mobile.png"
+    },
+    {
+      "slug": "Aurelis",
+      "ok": true,
+      "url": "http://127.0.0.1:3103",
+      "desktop": "/shots/Aurelis/desktop.png",
+      "mobile": "/shots/Aurelis/mobile.png"
+    },
+    {
+      "slug": "Beacon",
+      "ok": true,
+      "url": "http://localhost:3104",
+      "desktop": "/shots/Beacon/desktop.png",
+      "mobile": "/shots/Beacon/mobile.png"
+    },
+    {
+      "slug": "Marchetti",
+      "ok": true,
+      "url": "http://127.0.0.1:3105",
+      "desktop": "/shots/Marchetti/desktop.png",
+      "mobile": "/shots/Marchetti/mobile.png"
+    },
+    {
+      "slug": "Halden",
+      "ok": true,
+      "url": "http://localhost:3106",
+      "desktop": "/shots/Halden/desktop.png",
+      "mobile": "/shots/Halden/mobile.png"
+    },
+    {
+      "slug": "Graphite",
+      "ok": true,
+      "url": "http://localhost:3107",
+      "desktop": "/shots/Graphite/desktop.png",
+      "mobile": "/shots/Graphite/mobile.png"
+    },
+    {
+      "slug": "Gold-10y",
+      "ok": true,
+      "url": "http://127.0.0.1:3108",
+      "desktop": "/shots/Gold-10y/desktop.png",
+      "mobile": "/shots/Gold-10y/mobile.png"
+    },
+    {
+      "slug": "UiG",
+      "ok": true,
+      "url": "http://127.0.0.1:3109",
+      "desktop": "/shots/UiG/desktop.png",
+      "mobile": "/shots/UiG/mobile.png"
+    },
+    {
+      "slug": "Nexus-Store",
+      "ok": true,
+      "url": "http://localhost:3110",
+      "desktop": "/shots/Nexus-Store/desktop.png",
+      "mobile": "/shots/Nexus-Store/mobile.png"
+    },
+    {
+      "slug": "Folio-Academy",
+      "ok": true,
+      "url": "http://localhost:3111",
+      "desktop": "/shots/Folio-Academy/desktop.png",
+      "mobile": "/shots/Folio-Academy/mobile.png"
+    },
+    {
+      "slug": "Interface-Playground",
+      "ok": true,
+      "url": "http://127.0.0.1:3112",
+      "desktop": "/shots/Interface-Playground/desktop.png",
+      "mobile": "/shots/Interface-Playground/mobile.png"
+    },
+    {
+      "slug": "Demolition-Crane",
+      "ok": true,
+      "url": "http://127.0.0.1:3113",
+      "desktop": "/shots/Demolition-Crane/desktop.png",
+      "mobile": "/shots/Demolition-Crane/mobile.png"
+    },
+    {
+      "slug": "Tower-Crane",
+      "ok": true,
+      "url": "http://127.0.0.1:3114",
+      "desktop": "/shots/Tower-Crane/desktop.png",
+      "mobile": "/shots/Tower-Crane/mobile.png"
+    },
+    {
+      "slug": "CityG",
+      "ok": true,
+      "url": "http://127.0.0.1:3121",
+      "desktop": "/shots/CityG/desktop.png",
+      "mobile": "/shots/CityG/mobile.png"
+    },
+    {
+      "slug": "GoldXI",
+      "ok": true,
+      "url": "http://127.0.0.1:3122",
+      "desktop": "/shots/GoldXI/desktop.png",
+      "mobile": "/shots/GoldXI/mobile.png"
+    },
+    {
+      "slug": "SongG",
+      "ok": true,
+      "url": "http://127.0.0.1:3123",
+      "desktop": "/shots/SongG/desktop.png",
+      "mobile": "/shots/SongG/mobile.png"
+    },
+    {
+      "slug": "BlackJackG",
+      "ok": true,
+      "url": "http://localhost:3124",
+      "desktop": "/shots/BlackJackG/desktop.png",
+      "mobile": "/shots/BlackJackG/mobile.png"
+    },
+    {
+      "slug": "BacaratG",
+      "ok": true,
+      "url": "http://localhost:3125",
+      "desktop": "/shots/BacaratG/desktop.png",
+      "mobile": "/shots/BacaratG/mobile.png"
+    },
+    {
+      "slug": "TraderG",
+      "ok": true,
+      "url": "http://127.0.0.1:3126",
+      "desktop": "/shots/TraderG/desktop.png",
+      "mobile": "/shots/TraderG/mobile.png"
+    },
+    {
+      "slug": "TinyTacticsG",
+      "ok": true,
+      "url": "http://localhost:3127",
+      "desktop": "/shots/TinyTacticsG/desktop.png",
+      "mobile": "/shots/TinyTacticsG/mobile.png"
+    },
+    {
+      "slug": "ShadeG",
+      "ok": true,
+      "url": "http://127.0.0.1:3128",
+      "desktop": "/shots/ShadeG/desktop.png",
+      "mobile": "/shots/ShadeG/mobile.png"
+    },
+    {
+      "slug": "focus-studio",
+      "ok": true,
+      "url": "http://127.0.0.1:4173",
+      "desktop": "/shots/focus-studio/desktop.png",
+      "mobile": "/shots/focus-studio/mobile.png"
+    },
+    {
+      "slug": "Grain-Landing",
+      "ok": true,
+      "how": "capture",
+      "desktop": "/shots/Grain-Landing/desktop.png",
+      "url": "http://127.0.0.1:3220/index.html"
+    },
+    {
+      "slug": "GAME",
+      "ok": true,
+      "how": "cover",
+      "desktop": "/shots/GAME/desktop.png",
+      "mobile": "/shots/GAME/mobile.png"
+    },
+    {
+      "slug": "bandit-solver",
+      "ok": true,
+      "how": "cover",
+      "desktop": "/shots/bandit-solver/desktop.png",
+      "mobile": "/shots/bandit-solver/mobile.png"
+    },
+    {
+      "slug": "projectPROG",
+      "ok": true,
+      "how": "cover",
+      "desktop": "/shots/projectPROG/desktop.png",
+      "mobile": "/shots/projectPROG/mobile.png"
+    },
+    {
+      "slug": "esg-clean",
+      "ok": true,
+      "how": "cover",
+      "desktop": "/shots/esg-clean/desktop.png",
+      "mobile": "/shots/esg-clean/mobile.png"
+    },
+    {
+      "slug": "Kraam",
+      "ok": true,
+      "how": "capture",
+      "desktop": "/shots/Kraam/desktop.png"
+    },
+    {
+      "slug": "Raptor",
+      "ok": true,
+      "how": "capture",
+      "desktop": "/shots/Raptor/desktop.png"
+    },
+    {
+      "slug": "Urbanx",
+      "ok": true,
+      "how": "capture",
+      "desktop": "/shots/Urbanx/desktop.png"
+    },
+    {
+      "slug": "Vanished-Cast",
+      "ok": true,
+      "how": "capture",
+      "desktop": "/shots/Vanished-Cast/desktop.png"
+    },
+    {
+      "slug": "skyline-hills",
+      "ok": true,
+      "how": "copied",
+      "desktop": "/shots/skyline-hills/desktop.png"
+    },
+    {
+      "slug": "SmartDeskLight-3D",
+      "ok": true,
+      "how": "copied",
+      "desktop": "/shots/SmartDeskLight-3D/desktop.png"
+    },
+    {
+      "slug": "cat",
+      "ok": true,
+      "how": "copied",
+      "desktop": "/shots/cat/desktop.png"
+    },
+    {
+      "slug": "house-modern",
+      "ok": true,
+      "how": "copied",
+      "desktop": "/shots/house-modern/desktop.png"
+    },
+    {
+      "slug": "KyotoNightStreet",
+      "ok": true,
+      "how": "copied",
+      "desktop": "/shots/KyotoNightStreet/desktop.png"
+    },
+    {
+      "slug": "Deck-Kit",
+      "ok": true,
+      "how": "copied",
+      "desktop": "/shots/Deck-Kit/desktop.png"
+    },
+    {
+      "slug": "PolyFish",
+      "ok": true,
+      "how": "copied",
+      "desktop": "/shots/PolyFish/desktop.png"
+    },
+    {
+      "slug": "demolition-rush",
+      "ok": true,
+      "how": "copied",
+      "desktop": "/shots/demolition-rush/desktop.png"
+    },
+    {
+      "slug": "smartdesklight",
+      "ok": true,
+      "url": "file:///C:/Users/Xenti/SmartDeskLight/dashboard/docs/dashboard-day.png",
+      "desktop": "/shots/smartdesklight/desktop.png",
+      "mobile": null,
+      "via": "copied"
+    },
+    {
+      "slug": "spa-booking",
+      "ok": true,
+      "url": "http://127.0.0.1:3304/",
+      "desktop": "/shots/spa-booking/desktop.png",
+      "mobile": null,
+      "via": "capture"
+    },
+    {
+      "slug": "choyzzz",
+      "ok": true,
+      "url": "http://127.0.0.1:3302/index.html",
+      "desktop": "/shots/choyzzz/desktop.png",
+      "mobile": null,
+      "via": "capture"
+    },
+    {
+      "slug": "prexam",
+      "ok": true,
+      "url": "http://127.0.0.1:3301/study/quiz/index.html",
+      "desktop": "/shots/prexam/desktop.png",
+      "mobile": null,
+      "via": "capture"
+    },
+    {
+      "slug": "video-ads",
+      "ok": true,
+      "url": "file:///C:/Users/Xenti/Desktop/ProG/MEDIA/Videos/2026-11-01-0200_kitchen-midnight/renders/frames/f-042.72.jpg",
+      "desktop": "/shots/video-ads/desktop.png",
+      "mobile": null,
+      "via": "copied"
+    },
+    {
+      "slug": "datastructures-book",
+      "ok": true,
+      "url": "file:///C:/Users/Xenti/Desktop/ProG/STUDY/Data-Structures/pdf/01-vector.pdf",
+      "desktop": "/shots/datastructures-book/desktop.png",
+      "mobile": null,
+      "via": "rendered"
+    },
+    {
+      "slug": "foodorder",
+      "ok": true,
+      "url": "http://127.0.0.1:3303/",
+      "desktop": "/shots/foodorder/desktop.png",
+      "mobile": null,
+      "via": "capture"
+    }
+  ]
+}

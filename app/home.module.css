@@ -1,0 +1,855 @@
+/* Horizontal deck: one card per screen, rauno.me style. */
+
+.deck {
+  background: var(--color-paper);
+}
+
+.slide {
+  flex: 0 0 min(1080px, calc(100vw - 48px));
+  scroll-snap-align: center;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  padding: clamp(22px, 2.6vw, 40px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+}
+
+.slideTop {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--color-line);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.slideTitle {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  scroll-margin-top: 80px;
+}
+
+/* ── slide 1: hero ────────────────────────────────────────────────── */
+
+.heroBody {
+  margin: auto 0;
+  padding: clamp(18px, 3vh, 40px) 0;
+}
+
+.name {
+  margin: 0;
+  font-size: clamp(44px, 8.6vw, 118px);
+  font-weight: 600;
+  line-height: 1.04;
+  letter-spacing: -0.05em;
+  background: linear-gradient(
+    180deg,
+    var(--color-ink) 30%,
+    color-mix(in srgb, var(--color-ink) 62%, var(--color-accent))
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.name span {
+  display: block;
+}
+
+.name .indent {
+  padding-left: clamp(0px, 3.2vw, 52px);
+}
+
+.oneLiner {
+  margin: clamp(20px, 3vh, 34px) 0 0;
+  max-width: 46ch;
+  font-size: clamp(16px, 1.5vw, 21px);
+  line-height: 1.45;
+  letter-spacing: -0.012em;
+  color: var(--color-ink-2);
+}
+
+.heroLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 26px;
+  margin-top: clamp(18px, 2.6vh, 28px);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.heroLinks a {
+  text-decoration: none;
+  color: var(--color-ink);
+  border-bottom: 1px solid var(--color-line-strong);
+  padding-bottom: 3px;
+}
+
+.heroLinks a:hover {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+}
+
+.heroLinks .accent {
+  color: var(--color-accent-ink);
+  border-bottom-color: var(--color-accent);
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.statusDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--color-online);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-online) 22%, transparent);
+  animation: pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-online) 22%, transparent);
+  }
+
+  50% {
+    box-shadow: 0 0 0 7px transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .statusDot {
+    animation: none;
+  }
+}
+
+/* ── slide 2: selected cards ──────────────────────────────────────── */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+@media (max-width: 1100px) {
+  .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: var(--color-ink);
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: border-color 160ms ease, transform 200ms ease, box-shadow 200ms ease;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: var(--color-accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 320ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.card:hover,
+.card:focus-within {
+  border-color: var(--color-accent);
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 0 1px var(--color-accent),
+    0 18px 44px -24px color-mix(in srgb, var(--color-accent) 45%, transparent);
+}
+
+.card:hover::before,
+.card:focus-within::before {
+  transform: scaleX(1);
+}
+
+.cardHit {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+}
+
+.live {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin: auto 12px 12px;
+  padding: 7px 10px;
+  border: 1px solid var(--color-accent);
+  border-radius: 8px;
+  background: var(--color-accent-soft);
+  color: var(--color-accent-ink);
+  text-decoration: none;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.live span {
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+.live:hover {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #fff;
+}
+
+.caps {
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 3px;
+}
+
+.caps li {
+  position: relative;
+  padding-left: 12px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--color-ink-2);
+}
+
+.caps li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 5px;
+  height: 1px;
+  background: var(--color-line-strong);
+}
+
+.card:hover,
+.card:focus-visible {
+  border-color: var(--color-accent);
+}
+
+.cardMedia {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-bottom: 1px solid var(--color-line);
+  background: var(--color-surface);
+}
+
+.cardMedia img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 420ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.card:hover .cardMedia img,
+.card:focus-visible .cardMedia img {
+  transform: scale(1.03);
+}
+
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 9px 11px 11px;
+}
+
+.cardTop {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.cardName {
+  font-size: 15.5px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.card:hover .cardName {
+  color: var(--color-accent);
+}
+
+.cardWhat {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--color-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 9px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  padding: 3px 8px;
+  border: 1px solid var(--color-line-strong);
+  border-radius: 6px;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+
+/* ── slide 3: everything else ─────────────────────────────────────── */
+
+.list {
+  display: block;
+  margin-top: 6px;
+}
+
+.listRow {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1.1fr) minmax(0, 1.6fr) auto;
+  gap: 14px;
+  align-items: baseline;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--color-line);
+  text-decoration: none;
+  color: var(--color-ink);
+}
+
+.listRow:hover {
+  background: var(--color-paper);
+}
+
+.listNum {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--color-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.listName {
+  font-size: 14.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.listRow:hover .listName {
+  color: var(--color-accent);
+}
+
+.listWhat {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-muted);
+}
+
+.listMeta {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  white-space: nowrap;
+  text-align: right;
+}
+
+.buildGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--color-line);
+}
+
+@media (max-width: 900px) {
+  .buildGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.buildCard {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  background: var(--color-paper);
+}
+
+.iconBox {
+  width: 28px;
+  height: 28px;
+  margin-bottom: 8px;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+
+.toolStrip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 18px;
+}
+
+.toolChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: var(--color-paper);
+  font-size: 12px;
+  color: var(--color-ink-2);
+}
+
+.toolChip svg {
+  color: var(--color-muted);
+}
+
+.proseWide {
+  max-width: none;
+  column-count: 2;
+  column-gap: clamp(24px, 4vw, 56px);
+}
+
+.proseWide p {
+  break-inside: avoid;
+}
+
+@media (max-width: 900px) {
+  .proseWide {
+    column-count: 1;
+  }
+}
+
+.buildStep {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.buildText {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--color-muted);
+}
+
+.blockHead {
+  margin: 24px 0 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-line);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  scroll-margin-top: 80px;
+}
+
+/* ── slide 4: experience ──────────────────────────────────────────── */
+
+.job {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 2px 20px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.jobWhen {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  padding-top: 3px;
+}
+
+.jobTitle {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.jobRole {
+  font-weight: 400;
+  color: var(--color-muted);
+}
+
+.jobList {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 5px;
+}
+
+.jobList li {
+  position: relative;
+  padding-left: 15px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--color-ink-2);
+}
+
+.jobList li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 7px;
+  height: 1px;
+  background: var(--color-line-strong);
+}
+
+/* ── slide 5 about, slide 6 contact ───────────────────────────────── */
+
+.prose {
+  max-width: 58ch;
+  margin-top: 10px;
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: var(--color-ink-2);
+}
+
+.prose p + p {
+  margin-top: 12px;
+}
+
+.prose strong {
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+.skillRow {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--color-line);
+  font-size: 13.5px;
+  color: var(--color-muted);
+}
+
+.skillRow dt {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding-top: 3px;
+}
+
+.skillRow dd {
+  margin: 0;
+  color: var(--color-ink-2);
+}
+
+.mail {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: clamp(19px, 2.2vw, 30px);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  text-decoration: none;
+  color: var(--color-ink);
+  border-bottom: 2px solid var(--color-ink);
+  padding-bottom: 4px;
+  word-break: break-all;
+}
+
+.mail:hover {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+}
+
+.contactMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  margin-top: 22px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.contactMeta a {
+  color: var(--color-ink-2);
+  text-decoration: none;
+}
+
+.contactMeta a:hover {
+  color: var(--color-accent);
+}
+
+.more {
+  display: inline-block;
+  margin-top: 14px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-ink);
+  padding-bottom: 3px;
+}
+
+.more:hover {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+}
+
+/* ── responsive ───────────────────────────────────────────────────── */
+
+@media (max-width: 900px) {
+  .slide {
+    flex: 0 0 calc(100vw - 24px);
+    height: auto;
+    min-height: calc(100dvh - 210px);
+    max-height: none;
+    padding: 18px 16px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .listRow {
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 3px 10px;
+  }
+
+  .listWhat,
+  .listMeta {
+    grid-column: 2;
+    text-align: left;
+    white-space: normal;
+  }
+
+  .job {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .skillRow {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .mail {
+    font-size: clamp(18px, 5.6vw, 28px);
+  }
+}
+
+
+/* ── about slide ──────────────────────────────────────────────────── */
+
+.aboutGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  gap: clamp(24px, 3.4vw, 56px);
+  margin-top: 14px;
+  align-items: start;
+}
+
+.blockHeadFirst {
+  margin: 0 0 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--color-line);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  scroll-margin-top: 80px;
+}
+
+@media (max-width: 900px) {
+  .aboutGrid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+}
+
+
+.eduBlock {
+  margin-bottom: 4px;
+}
+
+.eduSchool {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.eduDegree {
+  margin: 3px 0 0;
+  font-size: 13.5px;
+  color: var(--color-ink-2);
+}
+
+.eduMeta {
+  margin: 3px 0 0;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.eduCourses {
+  margin: 8px 0 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--color-muted);
+}
+
+
+/* ── marquee + entrance motion ────────────────────────────────────── */
+
+.marquee {
+  margin-top: clamp(18px, 3vh, 30px);
+  overflow: hidden;
+  border-top: 1px solid var(--color-line);
+  padding-top: 12px;
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+.marqueeTrack {
+  display: flex;
+  width: max-content;
+  gap: 26px;
+  animation: marquee 38s linear infinite;
+}
+
+.marqueeItem {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+
+.marqueeItem::after {
+  content: "/";
+  margin-left: 26px;
+  color: var(--color-line-strong);
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.cards .card {
+  animation: rise 520ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+.cards .card:nth-child(1) { animation-delay: 10ms; }
+.cards .card:nth-child(2) { animation-delay: 45ms; }
+.cards .card:nth-child(3) { animation-delay: 80ms; }
+.cards .card:nth-child(4) { animation-delay: 115ms; }
+.cards .card:nth-child(5) { animation-delay: 150ms; }
+.cards .card:nth-child(6) { animation-delay: 185ms; }
+.cards .card:nth-child(7) { animation-delay: 220ms; }
+.cards .card:nth-child(8) { animation-delay: 255ms; }
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marqueeTrack,
+  .cards .card {
+    animation: none;
+  }
+}
