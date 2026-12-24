@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:54:40.972Z",
+  "generatedAt": "2026-12-24T13:06:02.244Z",
   "items": [
     {
       "slug": "bkk-cctv-dsde",
@@ -352,6 +352,13 @@
       "url": "https://impossible-stairs.vercel.app/",
       "desktop": "/shots/Impossible-Stairs/desktop.png",
       "mobile": "/shots/Impossible-Stairs/mobile.png"
+    },
+    {
+      "slug": "Paper-Pilot",
+      "ok": true,
+      "url": "https://paper-pilot-two-phi.vercel.app/",
+      "desktop": "/shots/Paper-Pilot/desktop.png",
+      "mobile": "/shots/Paper-Pilot/mobile.png"
     }
   ]
 }
