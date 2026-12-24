@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:21:19.285Z",
+  "generatedAt": "2026-12-24T12:54:40.972Z",
   "items": [
     {
       "slug": "bkk-cctv-dsde",
@@ -345,6 +345,13 @@
       "desktop": "/shots/foodorder/desktop.png",
       "mobile": null,
       "via": "capture"
+    },
+    {
+      "slug": "Impossible-Stairs",
+      "ok": true,
+      "url": "https://impossible-stairs.vercel.app/",
+      "desktop": "/shots/Impossible-Stairs/desktop.png",
+      "mobile": "/shots/Impossible-Stairs/mobile.png"
     }
   ]
 }
