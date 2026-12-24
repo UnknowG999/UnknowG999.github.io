@@ -110,6 +110,20 @@ Every runnable project is deployed on its own from its own repository and linked
 `src/content/projects.ts` through the `live` field. No build output is vendored into this
 repository, so the site never carries a copy of another project's source.
 
+Checklist for adding a new project:
+
+1. **Own repo, private by default.** Create `UnknowG999/<project>` as a private repository and
+   push the project source there — never into this repository. Example:
+   `github.com/UnknowG999/bauhaus-snake` (private).
+2. **Deploy from the project folder** (for static or Vercel projects:
+   `vercel deploy --prod --yes --name <lowercase-name>`) and put the production URL in `live`.
+   Vercel project names must be lowercase; `.vercel/` stays ignored.
+3. **Add an entry** in `src/content/projects.ts` — slug, copy, stack, metrics, `sourcePath`,
+   `live`, plus `featured: true` for Selected work or `hidden: true` to keep it off the site.
+4. **Screenshots only:** `public/shots/<slug>/desktop.png` (1440×900) and `mobile.png` (390×844).
+5. Run `node scripts/check-paths.mjs && npm run build`, then push `main` — GitHub Actions
+   publishes the static export to GitHub Pages.
+
 ## Notes
 
 - No analytics, no cookies, no tracking.
