@@ -95,11 +95,18 @@
 }
 
 @media (max-width: 900px) {
+  /* Phones: stack the cards vertically instead of a horizontal deck. */
   .track {
+    flex-direction: column;
+    align-items: stretch;
     gap: 12px;
-    padding: 12px 12px 52px;
+    padding: 12px 12px 24px;
     height: auto;
-    overflow-y: visible;
-    scroll-snap-type: x mandatory;
+    overflow: visible;
+    scroll-snap-type: none;
+  }
+
+  .controls {
+    display: none;
   }
 }

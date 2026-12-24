@@ -26,7 +26,12 @@ export function SlideDeck({ children, labels }: Props) {
     const track = trackRef.current;
     if (!track) return;
 
+    // Below 900px the deck stacks vertically (see SlideDeck.module.css), so the
+    // horizontal-deck shortcuts must not hijack scrolling or arrow keys.
+    const isStacked = () => window.matchMedia("(max-width: 900px)").matches;
+
     const onKey = (e: KeyboardEvent) => {
+      if (isStacked()) return;
       if (e.key === "ArrowRight" || e.key === "PageDown") {
         e.preventDefault();
         goTo(active + 1);
@@ -37,6 +42,7 @@ export function SlideDeck({ children, labels }: Props) {
     };
 
     const onWheel = (e: WheelEvent) => {
+      if (isStacked()) return;
       if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
 
       const slide = (e.target as HTMLElement).closest("[data-slide]") as HTMLElement | null;
@@ -57,6 +63,7 @@ export function SlideDeck({ children, labels }: Props) {
     };
 
     const onFocusIn = (e: FocusEvent) => {
+      if (isStacked()) return;
       const slide = (e.target as HTMLElement).closest("[data-slide]") as HTMLElement | null;
       if (!slide) return;
       const index = Array.from(track.children).indexOf(slide);
@@ -82,7 +89,12 @@ export function SlideDeck({ children, labels }: Props) {
       const id = window.location.hash.slice(1);
       if (!id) return;
       const target = document.getElementById(id);
-      const slide = target?.closest("[data-slide]") as HTMLElement | null;
+      if (!target) return;
+      if (isStacked()) {
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
+      const slide = target.closest("[data-slide]") as HTMLElement | null;
       if (!slide) return;
       const index = Array.from(track.children).indexOf(slide);
       if (index >= 0) goTo(index);

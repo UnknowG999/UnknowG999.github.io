@@ -676,11 +676,19 @@
 
 @media (max-width: 900px) {
   .slide {
-    flex: 0 0 calc(100vw - 24px);
+    flex: 0 0 auto;
+    width: 100%;
     height: auto;
-    min-height: calc(100dvh - 210px);
+    min-height: 0;
     max-height: none;
     padding: 18px 16px;
+    overflow: visible;
+    scroll-snap-align: none;
+  }
+
+  /* the intro keeps a near-full first screen, every other card hugs its content */
+  .slide:first-child {
+    min-height: calc(100dvh - 116px);
   }
 
   .cards {
