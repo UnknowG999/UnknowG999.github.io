@@ -35,6 +35,8 @@ export type Project = {
   note?: string;
   /** local screenshot folder under /public/shots/<slug>/ */
   shots?: { desktop?: string; mobile?: string };
+  /** short demo video under /public (mp4), shown on the case page when it exists */
+  video?: string;
   /** keep in data but hide from the grid */
   hidden?: boolean;
 };

@@ -51,7 +51,7 @@ const COPY = {
     "C:\\Users\\Xenti\\Desktop\\ProG\\UNFINISHED\\3D\\cat\\screenshots\\cute_cat.png",
     "C:\\Users\\Xenti\\Desktop\\ProG\\UNFINISHED\\3D\\cat\\screenshots\\studio2.png",
   ],
-  "house-modern": ["C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\3D\\house-modern\\renders\\house_render_final.png"],
+  "house-modern": ["C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\3D\\house-modern\\renders\\house_golden_hour_poster.png"],
   KyotoNightStreet: [
     "C:\\Users\\Xenti\\Desktop\\ProG\\UNFINISHED\\Games\\KyotoNightStreet\\preview-isometric.png",
     "C:\\Users\\Xenti\\Desktop\\ProG\\UNFINISHED\\Games\\KyotoNightStreet\\preview-topdown.png",

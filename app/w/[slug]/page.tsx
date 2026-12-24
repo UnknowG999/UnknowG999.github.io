@@ -4,7 +4,7 @@ import { getProject, projects } from "@/src/content/projects";
 import { caseStudies } from "@/src/content/caseStudies";
 import { categoryLabel } from "@/lib/categories";
 import { withBase } from "@/lib/basePath";
-import { shotsFor } from "@/lib/shots";
+import { existingFile, shotsFor } from "@/lib/shots";
 import s from "./case.module.css";
 
 export const dynamicParams = false;
@@ -35,7 +35,8 @@ export default async function ProjectPage({ params }: PageProps) {
 
   const study = caseStudies[project.slug];
   const shots = shotsFor(project.slug, project.shots);
-  const hasShots = Boolean(shots.desktop || shots.mobile);
+  const video = existingFile(project.video);
+  const hasShots = Boolean(video || shots.desktop || shots.mobile);
 
   const index = projects.findIndex((p) => p.slug === project.slug);
   const prev = index > 0 ? projects[index - 1] : undefined;
@@ -185,8 +186,26 @@ export default async function ProjectPage({ params }: PageProps) {
           <h2 id="gallery-label" className={s.galleryLabel}>
             The build
           </h2>
-          <div className={shots.desktop && shots.mobile ? s.shots : `${s.shots} ${s.shotsSingle}`}>
-            {shots.desktop ? (
+          <div
+            className={
+              (video || shots.desktop) && shots.mobile ? s.shots : `${s.shots} ${s.shotsSingle}`
+            }
+          >
+            {video ? (
+              <div className={`${s.shot} ${s.desktop}`}>
+                <video
+                  controls
+                  muted
+                  loop
+                  playsInline
+                  preload="metadata"
+                  poster={shots.desktop ? withBase(shots.desktop) : undefined}
+                  aria-label={`${project.displayName} demo video`}
+                >
+                  <source src={withBase(video)} type="video/mp4" />
+                </video>
+              </div>
+            ) : shots.desktop ? (
               <div className={`${s.shot} ${s.desktop}`}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img

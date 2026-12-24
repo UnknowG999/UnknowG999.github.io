@@ -390,6 +390,16 @@
   max-height: 1080px;
 }
 
+.shot video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 1080px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #000;
+}
+
 .mobile {
   width: 100%;
   max-width: 264px;

@@ -30,3 +30,8 @@ export function existingShots(shots?: ShotPair): ShotPair {
     mobile: exists(shots?.mobile),
   };
 }
+
+/** Returns the public path only if the file is really on disk. */
+export function existingFile(publicPath?: string): string | undefined {
+  return exists(publicPath);
+}
