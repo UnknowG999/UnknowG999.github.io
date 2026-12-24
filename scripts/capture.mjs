@@ -56,6 +56,9 @@ const OVERRIDES = {
     cwd: path.join("C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\Data\\bkk-cctv-dsde", "dashboard"),
     devCmd: "npm run dev -- -p 3100",
   },
+  "samyan-air": {
+    cwd: path.join("C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\Data\\samyan-air", "web"),
+  },
   PokerG: { devCmd: "npx tsx server.ts", env: { NODE_ENV: "development" } },
   // server.js hardcodes `const PORT = 4173` and ignores the PORT env var.
   "focus-studio": { port: 4173 },

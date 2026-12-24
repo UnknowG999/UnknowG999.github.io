@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:55:18.605Z",
+  "generatedAt": "2026-12-24T09:08:31.445Z",
   "items": [
     {
       "slug": "bkk-cctv-dsde",
@@ -114,6 +114,44 @@
       "mobile": "/shots/Tower-Crane/mobile.png"
     },
     {
+      "slug": "Grain-Landing",
+      "ok": true,
+      "how": "capture",
+      "desktop": "/shots/Grain-Landing/desktop.png",
+      "url": "http://127.0.0.1:3220/index.html"
+    },
+    {
+      "slug": "Kraam",
+      "ok": true,
+      "how": "capture",
+      "desktop": "/shots/Kraam/desktop.png"
+    },
+    {
+      "slug": "Raptor",
+      "ok": true,
+      "how": "capture",
+      "desktop": "/shots/Raptor/desktop.png"
+    },
+    {
+      "slug": "Urbanx",
+      "ok": true,
+      "how": "capture",
+      "desktop": "/shots/Urbanx/desktop.png"
+    },
+    {
+      "slug": "Vanished-Cast",
+      "ok": true,
+      "how": "capture",
+      "desktop": "/shots/Vanished-Cast/desktop.png"
+    },
+    {
+      "slug": "Bauhaus-Snake",
+      "ok": true,
+      "url": "https://bauhaus-snake.vercel.app/",
+      "desktop": "/shots/Bauhaus-Snake/desktop.png",
+      "mobile": "/shots/Bauhaus-Snake/mobile.png"
+    },
+    {
       "slug": "CityG",
       "ok": true,
       "url": "http://127.0.0.1:3121",
@@ -170,25 +208,29 @@
       "mobile": "/shots/ShadeG/mobile.png"
     },
     {
-      "slug": "focus-studio",
-      "ok": true,
-      "url": "http://127.0.0.1:4173",
-      "desktop": "/shots/focus-studio/desktop.png",
-      "mobile": "/shots/focus-studio/mobile.png"
-    },
-    {
-      "slug": "Grain-Landing",
-      "ok": true,
-      "how": "capture",
-      "desktop": "/shots/Grain-Landing/desktop.png",
-      "url": "http://127.0.0.1:3220/index.html"
-    },
-    {
       "slug": "GAME",
       "ok": true,
       "how": "cover",
       "desktop": "/shots/GAME/desktop.png",
       "mobile": "/shots/GAME/mobile.png"
+    },
+    {
+      "slug": "PolyFish",
+      "ok": true,
+      "how": "copied",
+      "desktop": "/shots/PolyFish/desktop.png"
+    },
+    {
+      "slug": "demolition-rush",
+      "ok": true,
+      "how": "copied",
+      "desktop": "/shots/demolition-rush/desktop.png"
+    },
+    {
+      "slug": "KyotoNightStreet",
+      "ok": true,
+      "how": "copied",
+      "desktop": "/shots/KyotoNightStreet/desktop.png"
     },
     {
       "slug": "bandit-solver",
@@ -198,13 +240,6 @@
       "mobile": "/shots/bandit-solver/mobile.png"
     },
     {
-      "slug": "projectPROG",
-      "ok": true,
-      "how": "cover",
-      "desktop": "/shots/projectPROG/desktop.png",
-      "mobile": "/shots/projectPROG/mobile.png"
-    },
-    {
       "slug": "esg-clean",
       "ok": true,
       "how": "cover",
@@ -212,28 +247,11 @@
       "mobile": "/shots/esg-clean/mobile.png"
     },
     {
-      "slug": "Kraam",
+      "slug": "samyan-air",
       "ok": true,
-      "how": "capture",
-      "desktop": "/shots/Kraam/desktop.png"
-    },
-    {
-      "slug": "Raptor",
-      "ok": true,
-      "how": "capture",
-      "desktop": "/shots/Raptor/desktop.png"
-    },
-    {
-      "slug": "Urbanx",
-      "ok": true,
-      "how": "capture",
-      "desktop": "/shots/Urbanx/desktop.png"
-    },
-    {
-      "slug": "Vanished-Cast",
-      "ok": true,
-      "how": "capture",
-      "desktop": "/shots/Vanished-Cast/desktop.png"
+      "url": "http://127.0.0.1:3131",
+      "desktop": "/shots/samyan-air/desktop.png",
+      "mobile": "/shots/samyan-air/mobile.png"
     },
     {
       "slug": "skyline-hills",
@@ -260,28 +278,24 @@
       "desktop": "/shots/house-modern/desktop.png"
     },
     {
-      "slug": "KyotoNightStreet",
-      "ok": true,
-      "how": "copied",
-      "desktop": "/shots/KyotoNightStreet/desktop.png"
-    },
-    {
       "slug": "Deck-Kit",
       "ok": true,
       "how": "copied",
       "desktop": "/shots/Deck-Kit/desktop.png"
     },
     {
-      "slug": "PolyFish",
+      "slug": "focus-studio",
       "ok": true,
-      "how": "copied",
-      "desktop": "/shots/PolyFish/desktop.png"
+      "url": "http://127.0.0.1:4173",
+      "desktop": "/shots/focus-studio/desktop.png",
+      "mobile": "/shots/focus-studio/mobile.png"
     },
     {
-      "slug": "demolition-rush",
+      "slug": "projectPROG",
       "ok": true,
-      "how": "copied",
-      "desktop": "/shots/demolition-rush/desktop.png"
+      "how": "cover",
+      "desktop": "/shots/projectPROG/desktop.png",
+      "mobile": "/shots/projectPROG/mobile.png"
     },
     {
       "slug": "smartdesklight",
@@ -338,13 +352,6 @@
       "desktop": "/shots/foodorder/desktop.png",
       "mobile": null,
       "via": "capture"
-    },
-    {
-      "slug": "Bauhaus-Snake",
-      "ok": true,
-      "url": "https://bauhaus-snake.vercel.app/",
-      "desktop": "/shots/Bauhaus-Snake/desktop.png",
-      "mobile": "/shots/Bauhaus-Snake/mobile.png"
     }
   ]
 }
