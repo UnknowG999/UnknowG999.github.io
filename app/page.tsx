@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 const featured = visibleProjects.filter((p) => p.featured);
-const gallery = visibleProjects;
+const gallery = visibleProjects.filter((p) => !p.featured);
 
 const labels = ["Intro", "Selected", "Gallery", "About"];
 

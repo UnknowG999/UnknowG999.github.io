@@ -904,7 +904,7 @@ export const projects: Project[] = [
   },
   {
     slug: "choyzzz",
-    featured: true,
+    featured: false,
     tier: "gallery",
     displayName: "CHOYZZZ: AI Quiz Generator",
     live: "https://choyzzz.rachatat.com",
