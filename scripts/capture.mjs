@@ -57,7 +57,7 @@ const OVERRIDES = {
     devCmd: "npm run dev -- -p 3100",
   },
   "samyan-air": {
-    cwd: path.join("C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\Data\\samyan-air", "web"),
+    cwd: path.join("C:\\Users\\Xenti\\Desktop\\ProG\\UNFINISHED\\Data\\samyan-air", "web"),
   },
   PokerG: { devCmd: "npx tsx server.ts", env: { NODE_ENV: "development" } },
   // server.js hardcodes `const PORT = 4173` and ignores the PORT env var.

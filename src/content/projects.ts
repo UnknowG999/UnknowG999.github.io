@@ -740,33 +740,6 @@ export const projects: Project[] = [
     ],
     sourcePath: "C:\\Users\\Xenti\\Desktop\\ESGV2\\esg-clean",
   },
-  {
-    slug: "samyan-air",
-    featured: false,
-    tier: "gallery",
-    displayName: "Sam Yan Air: 24-Hour PM2.5 Forecast",
-    live: "https://samyan-air.vercel.app/",
-    capabilities: [
-      "Forecasts PM2.5 for the next 24 hours at 5 stations around Sam Yan",
-      "Refreshes hourly from Air4Thai readings and shows its own backtest",
-    ],
-    tagline:
-      "Five stations around Sam Yan, an hourly GitHub Actions pipeline, and a LightGBM forecast that beat the best baseline by 13.6% over a 14-day test window.",
-    whatItDoes: "Forecasts PM2.5 for the next 24 hours at five stations around Sam Yan.",
-    evidence: "5 stations · 10,070 readings · 13.6% better than baseline",
-    category: "data",
-    year: "2026",
-    stack: ["Python 3.13", "LightGBM", "pandas", "SQLite", "Next.js 16", "TypeScript", "GitHub Actions"],
-    metrics: [
-      { value: "13.59%", label: "lower MAE than best baseline (14-day test)" },
-      { value: "5", label: "stations around Sam Yan" },
-      { value: "24", label: "hours forecast, refreshed hourly" },
-    ],
-    sourcePath: "C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\Data\\samyan-air",
-    devCmd: "npm run dev -- -p 3131",
-    devPort: 3131,
-    shots: { desktop: "/shots/samyan-air/desktop.png", mobile: "/shots/samyan-air/mobile.png" },
-  },
 
   // ─────────────────────────── 3D / TOOLS ───────────────────────────
   {

@@ -247,13 +247,6 @@
       "mobile": "/shots/esg-clean/mobile.png"
     },
     {
-      "slug": "samyan-air",
-      "ok": true,
-      "url": "http://127.0.0.1:3131",
-      "desktop": "/shots/samyan-air/desktop.png",
-      "mobile": "/shots/samyan-air/mobile.png"
-    },
-    {
       "slug": "skyline-hills",
       "ok": true,
       "how": "copied",
