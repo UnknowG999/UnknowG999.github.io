@@ -865,6 +865,7 @@ export const projects: Project[] = [
     featured: true,
     tier: "gallery",
     displayName: "Smart Desk Light: ESP32 Platform",
+    live: "https://smartdesklight.vercel.app/",
     capabilities: ["Reads the room from an ESP32 sensor","Charts and controls it from a web dashboard"],
     tagline:
       "A desk lamp with a sensor node, a FreeRTOS gateway, MQTT telemetry into Postgres, and a Next.js control dashboard.",
