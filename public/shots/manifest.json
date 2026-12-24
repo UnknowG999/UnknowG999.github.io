@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T05:15:50.277Z",
+  "generatedAt": "2026-12-24T06:55:18.605Z",
   "items": [
     {
       "slug": "bkk-cctv-dsde",
@@ -318,7 +318,7 @@
     {
       "slug": "video-ads",
       "ok": true,
-      "url": "file:///C:/Users/Xenti/Desktop/ProG/MEDIA/Videos/2026-11-01-0200_kitchen-midnight/renders/frames/f-042.72.jpg",
+      "url": "file:///C:/Users/Xenti/Desktop/ProG/EXTRAS/Media/Videos/2026-11-01-0200_kitchen-midnight/renders/frames/f-042.72.jpg",
       "desktop": "/shots/video-ads/desktop.png",
       "mobile": null,
       "via": "copied"
@@ -338,6 +338,13 @@
       "desktop": "/shots/foodorder/desktop.png",
       "mobile": null,
       "via": "capture"
+    },
+    {
+      "slug": "Bauhaus-Snake",
+      "ok": true,
+      "url": "https://bauhaus-snake.vercel.app/",
+      "desktop": "/shots/Bauhaus-Snake/desktop.png",
+      "mobile": "/shots/Bauhaus-Snake/mobile.png"
     }
   ]
 }

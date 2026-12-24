@@ -53,7 +53,7 @@ const PW_DIRS = [
  */
 const OVERRIDES = {
   "bkk-cctv-dsde": {
-    cwd: path.join("C:\\Users\\Xenti\\Desktop\\ProG\\bkk-cctv-dsde", "dashboard"),
+    cwd: path.join("C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\Data\\bkk-cctv-dsde", "dashboard"),
     devCmd: "npm run dev -- -p 3100",
   },
   PokerG: { devCmd: "npx tsx server.ts", env: { NODE_ENV: "development" } },

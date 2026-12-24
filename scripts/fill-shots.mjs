@@ -21,16 +21,16 @@ const SERVER_TIMEOUT_MS = 20_000;
 const HIDE_SCROLLBARS = ["--hide-scrollbars", "--disable-dev-shm-usage"];
 
 const CAPTURE = [
-  { slug: "Grain-Landing", dir: "C:\\Users\\Xenti\\Desktop\\ProG\\WEBS\\Grain-Landing", port: 3220 },
-  { slug: "Kraam", dir: "C:\\Users\\Xenti\\Desktop\\ProG\\WEBS\\Kraam", port: 3221 },
+  { slug: "Grain-Landing", dir: "C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\Web\\Grain-Landing", port: 3220 },
+  { slug: "Kraam", dir: "C:\\Users\\Xenti\\Desktop\\ProG\\UNFINISHED\\Web\\Kraam", port: 3221 },
   {
     slug: "Raptor",
-    dir: "C:\\Users\\Xenti\\Desktop\\ProG\\WEBS\\Raptor",
+    dir: "C:\\Users\\Xenti\\Desktop\\ProG\\UNFINISHED\\Web\\Raptor",
     entry: "raptor.html",
     port: 3222,
   },
-  { slug: "Urbanx", dir: "C:\\Users\\Xenti\\Desktop\\ProG\\WEBS\\Urbanx", port: 3223 },
-  { slug: "Vanished-Cast", dir: "C:\\Users\\Xenti\\Desktop\\ProG\\WEBS\\Vanished-Cast", port: 3224 },
+  { slug: "Urbanx", dir: "C:\\Users\\Xenti\\Desktop\\ProG\\UNFINISHED\\Web\\Urbanx", port: 3223 },
+  { slug: "Vanished-Cast", dir: "C:\\Users\\Xenti\\Desktop\\ProG\\UNFINISHED\\Web\\Vanished-Cast", port: 3224 },
   {
     slug: "esg-clean",
     dir: "C:\\Users\\Xenti\\Desktop\\ESGV2\\esg-clean\\Web\\ClientApp\\dist\\browser",
@@ -40,33 +40,33 @@ const CAPTURE = [
 
 const COPY = {
   "skyline-hills": [
-    "C:\\Users\\Xenti\\Desktop\\ProG\\BLENDER\\skyline-hills\\renders\\render_hero.png",
-    "C:\\Users\\Xenti\\Desktop\\ProG\\BLENDER\\skyline-hills\\renders\\render_village.png",
+    "C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\3D\\skyline-hills\\renders\\render_hero.png",
+    "C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\3D\\skyline-hills\\renders\\render_village.png",
   ],
   "SmartDeskLight-3D": [
-    "C:\\Users\\Xenti\\Desktop\\ProG\\SmartDeskLight-3D\\smartdesklight_wiring_4k.png",
-    "C:\\Users\\Xenti\\Desktop\\ProG\\SmartDeskLight-3D\\smartdesklight_wiring_1920.jpg",
+    "C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\3D\\SmartDeskLight-3D\\smartdesklight_wiring_4k.png",
+    "C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\3D\\SmartDeskLight-3D\\smartdesklight_wiring_1920.jpg",
   ],
   cat: [
-    "C:\\Users\\Xenti\\Desktop\\ProG\\BLENDER\\cat\\screenshots\\cute_cat.png",
-    "C:\\Users\\Xenti\\Desktop\\ProG\\BLENDER\\cat\\screenshots\\studio2.png",
+    "C:\\Users\\Xenti\\Desktop\\ProG\\UNFINISHED\\3D\\cat\\screenshots\\cute_cat.png",
+    "C:\\Users\\Xenti\\Desktop\\ProG\\UNFINISHED\\3D\\cat\\screenshots\\studio2.png",
   ],
-  "house-modern": ["C:\\Users\\Xenti\\Desktop\\ProG\\BLENDER\\house-modern\\renders\\house_render_final.png"],
+  "house-modern": ["C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\3D\\house-modern\\renders\\house_render_final.png"],
   KyotoNightStreet: [
-    "C:\\Users\\Xenti\\Desktop\\ProG\\GAMES\\KyotoNightStreet\\preview-isometric.png",
-    "C:\\Users\\Xenti\\Desktop\\ProG\\GAMES\\KyotoNightStreet\\preview-topdown.png",
+    "C:\\Users\\Xenti\\Desktop\\ProG\\UNFINISHED\\Games\\KyotoNightStreet\\preview-isometric.png",
+    "C:\\Users\\Xenti\\Desktop\\ProG\\UNFINISHED\\Games\\KyotoNightStreet\\preview-topdown.png",
   ],
   "Deck-Kit": [
-    "C:\\Users\\Xenti\\Desktop\\ProG\\TOOLS\\Deck-Kit\\out\\png\\slide-07.png",
-    "C:\\Users\\Xenti\\Desktop\\ProG\\TOOLS\\Deck-Kit\\out\\png\\slide-01.png",
+    "C:\\Users\\Xenti\\Desktop\\ProG\\UNFINISHED\\Tools\\Deck-Kit\\out\\png\\slide-07.png",
+    "C:\\Users\\Xenti\\Desktop\\ProG\\UNFINISHED\\Tools\\Deck-Kit\\out\\png\\slide-01.png",
   ],
   PolyFish: [
-    "C:\\Users\\Xenti\\Desktop\\ProG\\GAMES\\PolyFish\\docs\\shot_hud.png",
-    "C:\\Users\\Xenti\\Desktop\\ProG\\GAMES\\PolyFish\\docs\\shot_world.png",
+    "C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\Games\\PolyFish\\docs\\shot_hud.png",
+    "C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\Games\\PolyFish\\docs\\shot_world.png",
   ],
   "demolition-rush": [
-    "C:\\Users\\Xenti\\Desktop\\ProG\\GAMES\\demolition-rush\\shot.png",
-    "C:\\Users\\Xenti\\Desktop\\ProG\\GAMES\\demolition-rush\\shot_menu.png",
+    "C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\Games\\demolition-rush\\shot.png",
+    "C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\Games\\demolition-rush\\shot_menu.png",
   ],
 };
 
