@@ -465,14 +465,14 @@ export const projects: Project[] = [
     tagline:
       "A 75-second courier run over a paper-folded village under a swirling painted night sky: grab golden parcels, thread the rings, dodge the rooftops. Folded gable, pyramid and spire roofs, a hand-built paper dart, a seeded 10-chunk city and no post-processing keep every frame light; every sound is synthesised.",
     whatItDoes: "A paper-plane courier game through an origami village under a painted Starry Night sky.",
-    evidence: "1,930 lines · Starry Night paper renderer",
+    evidence: "1,977 lines · Starry Night paper renderer",
     category: "game",
     year: "2026",
     stack: ["Three.js", "WebAudio", "Canvas", "HTML/CSS"],
     metrics: [
       { value: "10", label: "live chunks · instanced folded towers" },
       { value: "0", label: "image, model or audio files" },
-      { value: "1,930", label: "lines, one HTML file" },
+      { value: "1,977", label: "lines, one HTML file" },
     ],
     sourcePath: "C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\Web\\Paper-Pilot",
     devCmd: "npx http-server -p 3142 -c-1 .",
