@@ -1038,6 +1038,54 @@ export const projects: Project[] = [
     ],
     sourcePath: "C:\\Users\\Xenti\\Desktop\\work\\pro",
   },
+
+  // video / hooks
+  {
+    slug: "bryson-tiller-hooks",
+    featured: false,
+    tier: "gallery",
+    displayName: "Bryson Tiller Hook Compilation: Now-Playing Video",
+    whatItDoes: "Builds Spotify-style now-playing videos from the most-replayed hooks of Bryson Tiller.",
+    evidence: "7 hooks · 16:9 + 9:16 · -14 LUFS",
+    tagline:
+      "Seven Bryson Tiller hooks cut from YouTube's Most-replayed heatmap, dressed as a clean now-playing screen, and mastered to -14 LUFS for both 16:9 and 9:16.",
+    category: "tool",
+    year: "2026",
+    context: "Fan-made, code-rendered video: audio from the owner's own files; covers are official album artwork.",
+    stack: ["Python 3.13", "Pillow", "numpy", "ffmpeg", "YouTube heatmap", "iTunes artwork API"],
+    metrics: [
+      { value: "7", label: "hooks from the most-replayed graph" },
+      { value: "2", label: "formats: 16:9 + 9:16" },
+      { value: "-14 LUFS", label: "loudness per hook" },
+      { value: "4:34 / 2:16", label: "runtime" },
+    ],
+    sourcePath: "C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\Tools\\bryson-tiller-hooks",
+    shots: { desktop: "/shots/bryson-tiller-hooks/desktop.png", mobile: "/shots/bryson-tiller-hooks/mobile.png" },
+    video: "/shots/bryson-tiller-hooks/demo.mp4",
+  },
+  {
+    slug: "fetty-wap-hooks",
+    featured: false,
+    tier: "gallery",
+    displayName: "Fetty Wap Hook Reels: Vocal-Aligned Cut",
+    whatItDoes: "Cuts seven Fetty Wap hooks on vocal phrase gaps so every fade lands in a quiet lull.",
+    evidence: "7 hooks · 3:05 · 9:16 · 0.8s lull fades",
+    tagline:
+      "Seven Fetty Wap hook clips for TikTok and Reels, cut with a separated vocal stem so every boundary and 0.8s fade sits in a quiet gap between sung phrases.",
+    category: "tool",
+    year: "2026",
+    context: "Fan-made 9:16 reel: audio from the owner's own files, official album artwork, vocals separated locally with UVR MDX.",
+    stack: ["Python 3.13", "Pillow", "numpy", "ffmpeg", "UVR MDX vocal stem", "faster-whisper"],
+    metrics: [
+      { value: "7", label: "Fetty Wap hooks" },
+      { value: "3:05", label: "vertical runtime" },
+      { value: "25–29s", label: "per clip" },
+      { value: "-14 LUFS", label: "loudness per hook" },
+    ],
+    sourcePath: "C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\Tools\\fetty-wap-hooks",
+    shots: { desktop: "/shots/fetty-wap-hooks/desktop.png", mobile: "/shots/fetty-wap-hooks/mobile.png" },
+    video: "/shots/fetty-wap-hooks/demo.mp4",
+  },
 ];
 
 export const featuredProjects = projects.filter((p) => p.featured);
