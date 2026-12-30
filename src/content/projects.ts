@@ -1109,6 +1109,29 @@ export const projects: Project[] = [
     shots: { desktop: "/shots/fetty-wap-hooks/desktop.png", mobile: "/shots/fetty-wap-hooks/mobile.png" },
     video: "/shots/fetty-wap-hooks/demo.mp4",
   },
+  {
+    slug: "fetty-wap-jugg-typography",
+    featured: false,
+    tier: "gallery",
+    displayName: "Jugg Typography: Kinetic Lyric Video",
+    whatItDoes: "Turns Fetty Wap's Jugg hook + verse into a two-colour kinetic-typography lyric clip, word-synced to the vocal.",
+    evidence: "39.75s · 60fps · 16:9 + 9:16 + alt palette",
+    tagline:
+      "Jugg (Fetty Wap feat. Monty) as a two-colour kinetic-typography clip: hard-cut cream/ink flips, Anton outline/split/wipe words, auto-fitted captions, 11 RGB-split edit punches, beat shake and faint 1738 / Zoo Gang background stamps.",
+    category: "tool",
+    year: "2026",
+    context: "Fan-made, code-rendered lyric video: audio from the owner's own files; word starts timed against the separated vocal stem (formant + RMS + wav2vec2 CTC + whisper).",
+    stack: ["Python 3.13", "OpenCV", "Pillow", "ffmpeg", "faster-whisper", "wav2vec2 CTC", "librosa", "UVR MDX vocal stem"],
+    metrics: [
+      { value: "39.75s", label: "runtime, hook + verse" },
+      { value: "34", label: "typographic cards" },
+      { value: "60 fps", label: "16:9 + 9:16 + alt palette" },
+      { value: "-14 LUFS", label: "loudness master" },
+    ],
+    sourcePath: "C:\\Users\\Xenti\\Desktop\\ProG\\PROJECTS\\Tools\\fetty-wap-jugg-typography",
+    shots: { desktop: "/shots/fetty-wap-jugg-typography/desktop.png", mobile: "/shots/fetty-wap-jugg-typography/mobile.png" },
+    video: "/shots/fetty-wap-jugg-typography/demo.mp4",
+  },
 ];
 
 export const featuredProjects = projects.filter((p) => p.featured);
